@@ -10,7 +10,7 @@
 - 📫 How to reach me: tarekeee098@gmail.com
 - ⚡ Fun fact: I love learning new technologies and turning ideas into real-world projects.
 
-- 
+  
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tarek-rahman-bd/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tarekeee098@gmail.com) 
 
